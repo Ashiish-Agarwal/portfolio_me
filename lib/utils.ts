@@ -5,5 +5,5 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
-export const domain = "https://aviiportfolio.netlify.app".toString()
+export const domain = "https://ashiishagarwall-coral.vercel.app/".toString()
 export const github = "https://github.com/Ashiish-Agarwal".toString()

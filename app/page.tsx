@@ -22,7 +22,7 @@ export default function Home() {
 
 
   return (
-    <div  className="  flex  flex-col gap-2 w-full h-full bg-white dark:bg-neutral-950 text-black dark:text-white">
+    <div  className="  flex  flex-col gap-2 w-full h-full bg-white dark:bg-neutral-950 text-black dark:text-white overflow-hidden">
       <MusicPlayer/>
 <section className=" h-full w-full ">
   <div className=" text-black dark:text-white text-center h-full w-full flex items-center justify-center mt-10 gap-2 flex-col ">
