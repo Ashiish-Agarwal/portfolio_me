@@ -35,7 +35,7 @@ const techStack = [
   },
   {
     title: "Database & Storage",
-    description: "PostgreSQL, SQLite, Redis",
+    description: " basically i am thinking to create ",
     icon: "🗄️",
   },
   {

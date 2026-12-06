@@ -7,3 +7,4 @@ export function cn(...inputs: ClassValue[]) {
 
 export const domain = "https://ashiishagarwall-coral.vercel.app/".toString()
 export const github = "https://github.com/Ashiish-Agarwal".toString()
+

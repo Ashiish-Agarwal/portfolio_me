@@ -45,7 +45,7 @@ export default function Home() {
    <DraggableCardDemo/>
 
   </div>
-  <div className=" flex items-center justify-center gap-2 mt-5  flex-col w-full h-full ml-20   ">
+  <div className=" flex items-center justify-center gap-2 mt-5  flex-col w-full h-full    ">
    <Rust/>
   </div>
   <div>
