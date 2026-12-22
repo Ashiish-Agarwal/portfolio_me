@@ -5,6 +5,12 @@ import ClickSpark from "@/components/ClickSpark";
 import { ThemeProvider } from "@/components/themeprovider";
 import { ModeToggle } from "@/components/theme";
 import { domain } from "@/lib/utils";
+import type { Viewport } from "next";
+
+export const viewport: Viewport = {
+  width: 1024,
+  initialScale: 1,
+};
 
 
 const sourGummy= Sour_Gummy({
@@ -59,7 +65,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.className} ${geistMono.className} ${sourGummy.className} antialiased`}
+        className={`${geistSans.className} ${geistMono.className} ${sourGummy.className} antialiased min-w-[1024px] container mx-auto bg-white dark:bg-neutral-950 text-black dark:text-white overflow-x-hidden `}
       >
          <ThemeProvider
             attribute="class"

@@ -26,15 +26,13 @@ export default function Home() {
       <MusicPlayer/>
 <section className=" h-full w-full ">
   <div className=" text-black dark:text-white text-center h-full w-full flex items-center justify-center mt-10 gap-2 flex-col ">
-    <h1 className="text-4xl font-semibold sour-gummy">Ashish agarwal 👋</h1>
+    <h1 className="text-4xl font-semibold sour-gummy"> Ashish agarwal 👋</h1>
    
 
     <div className=" bg-red-950  w-fit p-1 text-center cursor-alias  rounded-md hover:scale-105 transition-all duration-300 ease-in-out hover:rounded-none">
  
  <Link href="/rust-developer" className=" font-semibold text-white  ">
- <h1 className=" font-semibold text-white  ">Full Stack Developer  .</h1>
- 
-  ohh u want a rust dev click me i show u hell   .</Link>
+ <h1 className=" font-semibold text-white  ">Full Stack Developer  .</h1> ohh u want a rust dev click me i show u hell   .</Link>
 
 
 
